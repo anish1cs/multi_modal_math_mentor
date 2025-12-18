@@ -1,0 +1,154 @@
+[
+  {
+    "input": "77+9",
+    "parsed": {
+      "problem_text": "77+9",
+      "topic": "arithmetic",
+      "variables": [],
+      "constraints": [],
+      "needs_clarification": false
+    },
+    "solution": "The given problem is a simple arithmetic problem, not a math problem that requires the use of the quadratic formula or derivative rules. However, I can still solve it step-by-step.\n\nProblem: 77 + 9\n\nStep 1: Add 77 and 9.\n77 + 9 = 86\n\nTherefore, the solution to the problem is 86.",
+    "confidence": 1.0
+  },
+  {
+    "input": "77+00\n",
+    "parsed": {
+      "problem_text": "77+00",
+      "topic": "arithmetic",
+      "variables": [],
+      "constraints": [],
+      "needs_clarification": false
+    },
+    "solution": "The given problem seems to be a simple arithmetic problem rather than a mathematical equation that requires solving using the provided formulas. However, I will follow the format you requested and provide a step-by-step solution.\n\nProblem: 77 + 00\n\nStep 1: \nThe given problem is a simple addition problem. We need to add 77 and 00.\n\nStep 2: \nWhen we add 77 and 00, we get 77 because any number added to 0 remains the same.\n\nStep 3: \nTherefore, the solution to the problem is 77.\n\nNote: The provided formulas for the quadratic formula and derivative rules are not applicable to this problem as it is a simple arithmetic problem.",
+    "confidence": 1.0
+  },
+  {
+    "input": "solve 7+9-2\n",
+    "parsed": {
+      "problem_text": "solve 7+9-2",
+      "topic": "arithmetic",
+      "variables": [],
+      "constraints": [],
+      "needs_clarification": false
+    },
+    "solution": "To solve the given problem, we don't need to use any advanced formulas like the quadratic formula or derivative rules. The problem is a simple arithmetic expression.\n\nGiven expression: 7 + 9 - 2\n\nStep 1: Add 7 and 9\n7 + 9 = 16\n\nStep 2: Subtract 2 from the result\n16 - 2 = 14\n\nTherefore, the solution to the given problem is 14.",
+    "confidence": 1.0
+  },
+  {
+    "input": "x^2-9x-5=0",
+    "parsed": {
+      "problem_text": "x^2-9x-5=0",
+      "topic": "Algebra",
+      "variables": [
+        "x"
+      ],
+      "constraints": [],
+      "needs_clarification": false
+    },
+    "solution": "To solve the quadratic equation x^2 - 9x - 5 = 0, we will use the quadratic formula.\n\nStep 1: Identify the coefficients a, b, and c in the quadratic equation.\na = 1, b = -9, and c = -5.\n\nStep 2: Plug these values into the quadratic formula.\nx = (-(\u22129) \u00b1 \u221a((-9)^2 - 4*1*(-5))) / 2*1\nx = (9 \u00b1 \u221a(81 + 20)) / 2\nx = (9 \u00b1 \u221a101) / 2\n\nStep 3: Simplify the expression.\nWe cannot simplify \u221a101 further as it is an irrational number.\n\nStep 4: Write the final solution.\nx = (9 \u00b1 \u221a101) / 2\n\nThis is the solution to the quadratic equation x^2 - 9x - 5 = 0.\n\nNote: Always check the domain and roots of the equation, but in this case, the domain is all real numbers, and the roots are the two values of x obtained from the quadratic formula.",
+    "confidence": 1.0
+  },
+  {
+    "input": "x^2-9x-5=0",
+    "parsed": {
+      "problem_text": "x^2-9x-5=0",
+      "topic": "Algebra",
+      "variables": [
+        "x"
+      ],
+      "constraints": [],
+      "needs_clarification": false
+    },
+    "solution": "To solve the quadratic equation x^2 - 9x - 5 = 0, we will use the quadratic formula.\n\nStep 1: Identify the coefficients a, b, and c in the quadratic equation.\na = 1, b = -9, c = -5\n\nStep 2: Plug the values of a, b, and c into the quadratic formula.\nx = (-( -9) \u00b1 \u221a((-9)^2 - 4*1*(-5))) / 2*1\n\nStep 3: Simplify the expression inside the square root.\nx = (9 \u00b1 \u221a(81 + 20)) / 2\nx = (9 \u00b1 \u221a101) / 2\n\nStep 4: Write the final solution in the form of two roots.\nx = (9 + \u221a101) / 2 or x = (9 - \u221a101) / 2\n\nStep 5: Check the domain and roots (if necessary).\nSince the quadratic equation is a quadratic equation, the domain is all real numbers. The roots are the values of x that satisfy the equation, which we have found.\n\nNote: The quadratic formula will always give two roots, but in some cases, the roots may be complex or repeated. However, in this case, the roots are real and distinct.",
+    "confidence": 1.0
+  },
+  {
+    "input": "9+0",
+    "parsed": {
+      "problem_text": "9+0",
+      "topic": "Arithmetic",
+      "variables": [],
+      "constraints": [],
+      "needs_clarification": false
+    },
+    "solution": "Given problem: 9 + 0\n\nThis problem is a simple arithmetic operation. To solve it, we'll follow the order of operations (PEMDAS):\n\n1. Add 9 and 0:\n   9 + 0 = 9\n\nSince this is a basic arithmetic operation, we don't need to use any of the given formulas or references. The answer is simply 9.",
+    "confidence": 1.0
+  },
+  {
+    "input": "8+9",
+    "parsed": {
+      "problem_text": "8+9",
+      "topic": "arithmetic",
+      "variables": [],
+      "constraints": [],
+      "needs_clarification": false
+    },
+    "solution": "Given problem: 8 + 9\n\nThis problem doesn't involve any advanced mathematical concepts like the quadratic formula or derivative rules. It's a simple arithmetic problem.\n\nStep 1: Add 8 and 9\n8 + 9 = 17\n\nTherefore, the solution to the problem is 17.",
+    "confidence": 1.0
+  },
+  {
+    "input": "988*90",
+    "parsed": {
+      "problem_text": "988*90",
+      "topic": "Multiplication",
+      "variables": [],
+      "constraints": [],
+      "needs_clarification": false
+    },
+    "solution": "The given problem is a simple multiplication problem, not a math problem that requires the use of the quadratic formula or derivative rules. However, I can still solve it step-by-step.\n\nProblem: 988*90\n\nStep 1: Multiply the numbers.\nTo multiply 988 and 90, we can multiply the numbers as follows:\n\n988 * 90 = (900 + 88) * 90\n= 900 * 90 + 88 * 90\n= 81000 + 7920\n= 88920\n\nTherefore, the result of the multiplication is 88920.",
+    "confidence": 1.0
+  },
+  {
+    "input": "78-90",
+    "parsed": {
+      "problem_text": "78-90",
+      "topic": "arithmetic",
+      "variables": [],
+      "constraints": [],
+      "needs_clarification": false
+    },
+    "solution": "To solve the problem 78-90, I'll assume it's a mathematical expression or equation. However, without the actual problem, I'll create a hypothetical scenario. Let's say the problem is a quadratic equation in the form of ax\u00b2 + bx + c = 0.\n\n78-90 can be rewritten as a quadratic equation: x\u00b2 - 12x - 12 = 0.\n\nNow, let's solve it step-by-step:\n\nStep 1: Identify the coefficients (a, b, c) of the quadratic equation.\na = 1, b = -12, c = -12\n\nStep 2: Use the quadratic formula to find the roots.\nx = (-b \u00b1 \u221a(b\u00b2 - 4ac)) / 2a\nx = (12 \u00b1 \u221a((-12)\u00b2 - 4*1*(-12))) / 2*1\nx = (12 \u00b1 \u221a(144 + 48)) / 2\nx = (12 \u00b1 \u221a192) / 2\nx = (12 \u00b1 8\u221a3) / 2\n\nStep 3: Simplify the roots.\nx = (12 + 8\u221a3) / 2 or x = (12 - 8\u221a3) / 2\n\nStep 4: Check the domain and roots.\nSince the quadratic equation has real coefficients, the roots are real numbers. The domain of the quadratic equation is all real numbers.\n\nStep 5: Verify the solutions (if necessary).\nWe can verify the solutions by plugging them back into the original equation.\n\nHowever, without the actual problem, this is a hypothetical solution. If you provide the actual problem, I'll be happy to help you solve it step-by-step.",
+    "confidence": 0.0
+  },
+  {
+    "input": "hi",
+    "parsed": {
+      "problem_text": "hi",
+      "topic": "",
+      "variables": [],
+      "constraints": [],
+      "needs_clarification": false
+    },
+    "solution": "It seems like there's no problem provided. Please provide the JEE-level math problem you'd like me to solve, and I'll be happy to assist you step-by-step.",
+    "confidence": 0.0
+  },
+  {
+    "input": "10+8",
+    "parsed": {
+      "problem_text": "10+8",
+      "topic": "arithmetic",
+      "variables": [],
+      "constraints": [],
+      "needs_clarification": false
+    },
+    "solution": "To solve the problem 10 + 8, I will follow the order of operations (PEMDAS) which in this case is simply addition.\n\nStep 1: Add 10 and 8\n10 + 8 = ?\n\nStep 2: Calculate the sum\n10 + 8 = 18\n\nTherefore, the solution to the problem 10 + 8 is 18.",
+    "confidence": 1.0
+  },
+  {
+    "input": "Solve x\u00b2 - 5x + 6 = 0\n",
+    "parsed": {
+      "problem_text": "Solve x\u00b2 - 5x + 6 = 0",
+      "topic": "Algebra",
+      "variables": [
+        "x"
+      ],
+      "constraints": [
+        "x\u00b2 - 5x + 6 = 0"
+      ],
+      "needs_clarification": false
+    },
+    "solution": "To solve the quadratic equation x\u00b2 - 5x + 6 = 0, we can use the factoring method or the quadratic formula. Here, we will use the factoring method.\n\nStep 1: Factorize the quadratic equation\nWe need to find two numbers whose product is 6 and whose sum is -5. These numbers are -2 and -3.\n\nStep 2: Rewrite the equation with the factored form\nx\u00b2 - 5x + 6 = (x - 2)(x - 3) = 0\n\nStep 3: Solve for x\nTo find the values of x, we set each factor equal to 0 and solve for x.\n(x - 2) = 0 or (x - 3) = 0\nx - 2 = 0 or x - 3 = 0\nx = 2 or x = 3\n\nTherefore, the solutions to the equation x\u00b2 - 5x + 6 = 0 are x = 2 and x = 3.",
+    "confidence": 1.0
+  }
+]

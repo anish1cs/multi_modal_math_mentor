@@ -1,0 +1,17 @@
+streamlit
+groq
+sentence-transformers
+faiss-cpu
+sympy
+paddleocr
+paddlepaddle
+whisper
+torch
+numpy
+python-dotenv
+paddleocr
+paddlepaddle
+Pillow
+openai-whisper
+torch
+opencv-python
